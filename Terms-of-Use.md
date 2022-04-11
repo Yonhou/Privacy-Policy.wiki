@@ -2,8 +2,10 @@
 "App" as used here in refers to all products and services owned and operated by individual developer Hou Yongchao.
 # Terms
 By using the "App", you are agreeing to be bound by these terms of use, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using the App. The materials contained in this App are protected by applicable copyright and trademark law.
-Use License
+# Use License
 Permission is granted to temporarily download one copy of the materials (information or software) for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
+
+***
 modify or copy the materials;
 use the materials for any commercial purpose, or for any public display (commercial or non-commercial);
 attempt to decompile or reverse engineer any software contained within the app;
