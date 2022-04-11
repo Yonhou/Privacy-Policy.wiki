@@ -31,11 +31,11 @@ If we believe your actions are inconsistent with our user agreements or policies
 # Advertising and Analytics Services Provided by Others
 
 We allow others to provide analytics services and serve advertisements on our behalf across the web and in mobile applications. These entities use cookies, web beacons, device identifiers and other technologies to collect information about your use of the Services and other websites and online services, including your IP address, device identifiers, web browser, mobile network information, pages viewed, time spent on pages or in apps, links clicked, and conversion information. This information may be used by app others to, among other things, analyze and track data, determine the popularity of certain content, deliver advertising and content targeted to your interests on our Services and other websites and online services, and better understand your online activity. For more information about interest-based ads, or to opt out of having your web browsing information used for behavioral advertising purposes, please visit www.aboutads.info/choices. If you are in the EU, please visit www.youronlinechoices.eu/. Your device may also include a feature (“Limit Ad Tracking” on iOS or “Opt Out of Interest-Based Ads” or “Opt Out of Ads Personalization” on Android) that allows you to opt out of having certain information collected through apps used for behavioral advertising purposes.
-Your Choices
+# Your Choices
 
-# Mobile Push Notifications/Alerts
+## Mobile Push Notifications/Alerts
 
 With your consent, we send promotional and other push notifications to your mobile device. You can deactivate these messages at any time by changing the notification settings on your mobile device.
-Contact Us
+# Contact Us
 
 If you have any questions about this Privacy Policy, please contact us at: i.punk@qq.com
