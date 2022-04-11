@@ -1,5 +1,5 @@
 
-"App" as used here in refers to all products and services owned and operated by individual developer Hou Yongchao.
+"App" as used here in refers to all products and services owned and operated by individual developer Hou Yongchao(Referred as “developer” in the following).
 # Terms
 By using the "App", you are agreeing to be bound by these terms of use, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using the App. The materials contained in this App are protected by applicable copyright and trademark law.
 # Use License
