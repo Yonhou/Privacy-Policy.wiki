@@ -1,6 +1,6 @@
 **Effective date: 2026-11-14**
 
-BusBlink London is provided by **[Developer Name]** (“we,” “us,” or “our”). This policy explains what information is processed when you use the app, why it is processed, and the choices available to you.
+BusBlink London is provided by **Hou Yongchao** (“we,” “us,” or “our”). This policy explains what information is processed when you use the app, why it is processed, and the choices available to you.
 
 ## 1. Information We Process
 
